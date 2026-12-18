@@ -13,6 +13,20 @@ fixed. Both READMEs say so.
 
 ---
 
+#### Currently working on
+
+**Is government distrust priced? UK newspapers, machine learning and gilt spreads, 2010 to 2026**  
+*BSc dissertation, University of Birmingham, due April 2027.*  
+Is distrust of the UK government, as expressed in national newspapers,
+associated with wider gilt spreads once fiscal credibility and economic policy
+uncertainty are accounted for? I am building a distrust index from Guardian and
+Times articles (May 2010 to October 2026), classified by a TF-IDF baseline and
+DeBERTa-v3 NLI models against hand-labelled articles, and testing it with an
+event study of 5-year gilt-OIS spread changes. The proposal is complete; data
+collection is next.
+
+---
+
 #### Research
 
 **[Cross-exchange price discovery in Bitcoin](https://github.com/ChistoOleg/price-discovery)**  
