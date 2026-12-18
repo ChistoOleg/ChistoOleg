@@ -48,14 +48,15 @@ logs the 30 defects found and fixed along the way.
 #### Tools and systems
 
 **[Regulatory exposure scoring](https://github.com/ChistoOleg/regulatory-exposure-scoring)**  
-Ranks European companies by their exposure to carbon regulation. It started as
-a sales-targeting problem during an internship at a climate-software company.
-The main signal comes from EEA EU ETS registry data (84,056 rows): the share of
-a sector's verified emissions not covered by free allocation, by country. It
+Ranks European companies by their exposure to carbon regulation. The main
+signal comes from EEA EU ETS registry data (84,056 rows): the share of a
+sector's verified emissions not covered by free allocation, by country. It
 comes out at 0.87 for German power and 0.00 for German metals, which is what
-the allocation rules would predict. Every score returns its own arithmetic and
-the maximum reachable from data that can actually be obtained. Standard library
-only, 92 tests.
+the allocation rules would predict; for metals, that free allocation is being
+phased out between 2026 and 2034 as CBAM takes over. The project grew out of a
+company-targeting problem during an internship at a climate-software company.
+Every score returns its own arithmetic and the maximum reachable from data that
+can actually be obtained. Standard library only, 92 tests.
 
 **[Market Intelligence Bot](https://github.com/ChistoOleg/market-intel-bot)**  
 Self-hosted Telegram bot that sends scheduled cross-asset digests, per-ticker
