@@ -11,6 +11,9 @@ failed, and in the earnings study two of the three moderators an earlier
 version reported as significant disappeared once the standard errors were
 fixed. Both READMEs say so.
 
+I use AI tools for code guidance, for tidying up READMEs and the codebase, and
+for initial research.
+
 ---
 
 #### Currently working on
