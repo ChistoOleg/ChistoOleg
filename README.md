@@ -11,9 +11,6 @@ failed, and in the earnings study two of the three moderators an earlier
 version reported as significant disappeared once the standard errors were
 fixed. Both READMEs say so.
 
-I write most of my code myself. I use AI tools for code guidance, for tidying up
-READMEs and the codebase, and for initial research.
-
 ---
 
 #### Currently working on
@@ -91,6 +88,9 @@ walk-forward CV · structural-break tests
 `Python` · `pandas` · `NumPy` · `SciPy` · `statsmodels` · `scikit-learn` ·
 `LightGBM` · `EconML` · `DoubleML` · `SHAP` · `Optuna` · `asyncio` ·
 `websockets` · `SQLite` · `Docker` · `GitHub Actions`
+
+I write most of my code myself. I use AI tools for code guidance, for tidying up
+READMEs and the codebase, and for initial research.
 
 ---
 
