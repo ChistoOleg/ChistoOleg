@@ -22,8 +22,8 @@ associated with wider gilt spreads once fiscal credibility and economic policy
 uncertainty are accounted for? I am building a distrust index from Guardian and
 Times articles (May 2010 to October 2026), classified by a TF-IDF baseline and
 DeBERTa-v3 NLI models against hand-labelled articles, and testing it with an
-event study of 5-year gilt-OIS spread changes. The proposal is complete; data
-collection is next.
+event study of 5-year gilt-OIS spread changes. As of December 2026 the proposal
+is complete and data collection is next.
 
 ---
 
@@ -70,7 +70,7 @@ the allocation rules would predict; for metals, that free allocation is being
 phased out between 2026 and 2034 as CBAM takes over. The project grew out of a
 company-targeting problem during an internship at a climate-software company.
 Every score returns its own arithmetic and the maximum reachable from data that
-can actually be obtained. Standard library only, 92 tests.
+can actually be obtained. Standard library only, 92 tests in CI.
 
 **[Market Intelligence Bot](https://github.com/ChistoOleg/market-intel-bot)**  
 Self-hosted Telegram bot that sends scheduled cross-asset digests, per-ticker
@@ -79,7 +79,7 @@ Owner-locked, SQLite storage, Docker, 36 tests in CI.
 
 ---
 
-#### Methods and tools
+#### Toolkit
 
 Cointegration and VECMs · information and component shares · double-selection
 lasso · causal forests · clustered and HAC inference · block bootstrap · purged
