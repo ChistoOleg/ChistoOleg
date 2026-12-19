@@ -89,3 +89,8 @@ walk-forward CV · structural-break tests
 `LightGBM` · `EconML` · `DoubleML` · `SHAP` · `Optuna` · `asyncio` ·
 `websockets` · `SQLite` · `Docker` · `GitHub Actions`
 
+---
+
+#### Contact
+
+[vladvlad1635@gmail.com](mailto:vladvlad1635@gmail.com)
