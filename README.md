@@ -93,7 +93,3 @@ I write most of my code myself. I use AI tools for code guidance, for tidying up
 READMEs and the codebase, and for initial research.
 
 ---
-
-#### Contact
-
-[vladvlad1635@gmail.com](mailto:vladvlad1635@gmail.com)
